@@ -7,6 +7,10 @@
 - Открывайте свои предприятия и возвращайтесь за выручкой.
 - Превращайте свои фотографии в карточки и оформляйте телефон под себя.
 
+## Скриншоты
+
+<img src="screenshots/01-home.png" alt="Рабочий стол Neon OS" width="230"> <img src="screenshots/02-kiosk.png" alt="Киоск с наборами карточек" width="230"> <img src="screenshots/03-collections.png" alt="Список коллекций и прогресс" width="230">
+
 ## Установка
 
 Актуальная версия — **2.07**. Нужен телефон с Android 7.0 или новее. Возьмите подписанный APK на странице [релизов](https://github.com/nevrayne/neon-pocket/releases). Для вырезания объектов на фото и «Радара» нужны Google Play Services.
